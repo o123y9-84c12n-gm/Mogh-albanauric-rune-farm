@@ -7,3 +7,5 @@ Its a macro so make sure you got auto hotkey downloded. Make sure you run the fi
 Make sure you go to the side of grace facing the albanaurics. 
 
 Then just press F4 to begin and F3 to stop. 
+
+Enjoy farming runes.
